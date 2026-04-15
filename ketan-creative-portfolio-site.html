@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ketan V — Creative Leadership Portfolio</title>
+  <meta name="description" content="Creative leadership portfolio of Ketan V featuring fintech campaigns, app design, launch films, ad films, and 3D visualization." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&f[]=zodiak@400,700&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="light"] {
+      --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+      --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
+      --text-2xl: clamp(2rem, 1.2rem + 2.5vw, 3.5rem);
+      --text-3xl: clamp(2.8rem, 1rem + 4vw, 5.5rem);
+      --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem; --space-5: 1.25rem;
+      --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem; --space-12: 3rem; --space-16: 4rem; --space-20: 5rem; --space-24: 6rem;
+      --color-bg: #f6f3ee; --color-surface: #fcfbf8; --color-surface-2: #efeae2; --color-surface-offset: #e5ddd3;
+      --color-border: #d8d0c5; --color-divider: #e0d8ce; --color-text: #201d18; --color-text-muted: #665f57; --color-text-faint: #989086; --color-text-inverse: #fbfaf7;
+      --color-primary: #124b53; --color-primary-hover: #0f3940; --color-accent: #b8723f;
+      --shadow-sm: 0 2px 10px rgba(32,29,24,0.05); --shadow-md: 0 16px 40px rgba(32,29,24,0.08); --shadow-lg: 0 30px 80px rgba(32,29,24,0.14);
+      --radius-sm: 0.5rem; --radius-md: 0.85rem; --radius-lg: 1.1rem; --radius-xl: 1.6rem; --radius-full: 999px;
+      --font-display: 'Zodiak', Georgia, serif; --font-body: 'General Sans', Inter, sans-serif; --content: 1180px;
+    }
+    [data-theme="dark"] {
+      --color-bg: #13110f; --color-surface: #1b1815; --color-surface-2: #23201c; --color-surface-offset: #2d2823;
+      --color-border: #3a342d; --color-divider: #312b26; --color-text: #ece5dc; --color-text-muted: #b8aea3; --color-text-faint: #857d74; --color-text-inverse: #141210;
+      --color-primary: #74aab3; --color-primary-hover: #93c2ca; --color-accent: #d89c69;
+      --shadow-sm: 0 2px 10px rgba(0,0,0,0.22); --shadow-md: 0 16px 40px rgba(0,0,0,0.28); --shadow-lg: 0 30px 80px rgba(0,0,0,0.38);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { min-height: 100vh; background: var(--color-bg); color: var(--color-text); font: 400 var(--text-base)/1.65 var(--font-body); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    img, svg { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+    .container { width: min(calc(100% - 2rem), var(--content)); margin: 0 auto; }
+    .section { padding: clamp(var(--space-12), 9vw, var(--space-24)) 0; }
+    .eyebrow { display: inline-flex; align-items: center; gap: .5rem; padding: .5rem .9rem; border-radius: var(--radius-full); background: color-mix(in srgb, var(--color-primary) 10%, var(--color-surface)); color: var(--color-primary); font-size: var(--text-xs); letter-spacing: .08em; text-transform: uppercase; }
+    .eyebrow::before { content: ''; width: .5rem; height: .5rem; border-radius: 50%; background: currentColor; }
+    .site-header { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(16px); background: color-mix(in srgb, var(--color-bg) 86%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); }
+    .nav { min-height: 4.8rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand { display: inline-flex; align-items: center; gap: .8rem; font-weight: 600; }
+    .brand-mark { width: 2.5rem; height: 2.5rem; border-radius: .85rem; display: grid; place-items: center; background: linear-gradient(135deg, var(--color-primary), color-mix(in srgb, var(--color-primary) 56%, var(--color-accent))); color: white; box-shadow: var(--shadow-sm); }
+    .nav-links { display: flex; align-items: center; gap: 1.5rem; color: var(--color-text-muted); }
+    .nav-links a:hover { color: var(--color-text); }
+    .nav-actions { display: flex; align-items: center; gap: .75rem; }
+    .theme-toggle, .menu-toggle { width: 2.8rem; height: 2.8rem; border-radius: 50%; display: grid; place-items: center; background: var(--color-surface); border: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent); }
+    .menu-toggle { display: none; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3rem; padding: .9rem 1.2rem; border-radius: var(--radius-full); font-size: var(--text-sm); font-weight: 600; border: 1px solid transparent; transition: .2s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--color-primary); color: var(--color-text-inverse); }
+    .btn-primary:hover { background: var(--color-primary-hover); }
+    .btn-secondary { background: var(--color-surface); border-color: color-mix(in srgb, var(--color-text) 12%, transparent); }
+    .hero { padding: clamp(var(--space-12), 10vw, 8rem) 0 var(--space-12); }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 5vw, 5rem); align-items: end; }
+    .hero h1 { margin-top: 1.5rem; font: 700 var(--text-3xl)/0.95 var(--font-display); max-width: 11ch; letter-spacing: -.045em; }
+    .hero-copy { margin-top: 1.5rem; max-width: 62ch; color: var(--color-text-muted); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+    .hero-note { margin-top: 1rem; color: var(--color-text-faint); font-size: var(--text-sm); }
+    .hero-panel { background: linear-gradient(180deg, color-mix(in srgb, var(--color-surface) 75%, white), var(--color-surface-2)); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); border-radius: var(--radius-xl); padding: 2rem; box-shadow: var(--shadow-lg); }
+    .stat-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; margin-top: 1.5rem; }
+    .stat { padding: 1rem; border-radius: var(--radius-lg); background: color-mix(in srgb, var(--color-bg) 35%, var(--color-surface)); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); }
+    .stat strong { display: block; font: 700 var(--text-xl)/1 var(--font-display); margin-bottom: .35rem; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 2rem; }
+    .section-head h2 { margin-top: 1rem; font: 700 var(--text-2xl)/1 var(--font-display); letter-spacing: -.035em; }
+    .section-head p { max-width: 56ch; color: var(--color-text-muted); }
+    .cards { display: grid; grid-template-columns: repeat(12, 1fr); gap: 1.25rem; }
+    .card { grid-column: span 6; background: var(--color-surface); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-sm); }
+    .card.large { grid-column: span 7; }
+    .card.tall { grid-column: span 5; }
+    .card-media { aspect-ratio: 16/10; overflow: hidden; background: var(--color-surface-2); }
+    .card-media img { width: 100%; height: 100%; object-fit: cover; }
+    .card-body { padding: 1.4rem; display: grid; gap: 1rem; }
+    .kicker { font-size: var(--text-xs); letter-spacing: .08em; text-transform: uppercase; color: var(--color-text-faint); }
+    .card h3 { font-size: var(--text-lg); line-height: 1.2; }
+    .card p { color: var(--color-text-muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .tag { padding: .45rem .7rem; border-radius: var(--radius-full); background: var(--color-surface-2); color: var(--color-text-muted); font-size: var(--text-xs); }
+    .case-study { display: grid; grid-template-columns: .95fr 1.05fr; gap: 2rem; padding: 1.2rem; border-radius: calc(var(--radius-xl) + .2rem); background: var(--color-surface); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); box-shadow: var(--shadow-sm); margin-bottom: 1.4rem; }
+    .case-media { border-radius: var(--radius-lg); overflow: hidden; background: var(--color-surface-2); }
+    .case-media img { width: 100%; height: 100%; object-fit: cover; }
+    .case-content { display: grid; gap: 1rem; }
+    .case-content h3 { font: 700 var(--text-xl)/1.05 var(--font-display); letter-spacing: -.03em; }
+    .meta-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .8rem; }
+    .meta { padding: .85rem; border-radius: var(--radius-lg); background: var(--color-surface-2); }
+    .meta span { display: block; color: var(--color-text-faint); font-size: var(--text-xs); text-transform: uppercase; letter-spacing: .08em; margin-bottom: .35rem; }
+    .meta strong { display: block; font-size: var(--text-base); line-height: 1.35; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .detail-block { padding: 1rem 1.1rem; border-radius: var(--radius-lg); background: color-mix(in srgb, var(--color-surface-2) 70%, transparent); }
+    .detail-block h4 { margin-bottom: .65rem; font-size: var(--text-sm); text-transform: uppercase; letter-spacing: .08em; color: var(--color-text-faint); }
+    .detail-block p, .detail-block li { color: var(--color-text-muted); }
+    .detail-block ul { padding-left: 1rem; display: grid; gap: .45rem; }
+    .leadership-grid, .proof-grid, .contact-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.25rem; }
+    .panel { background: var(--color-surface); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); border-radius: var(--radius-xl); padding: 1.4rem; box-shadow: var(--shadow-sm); }
+    .panel h3 { font-size: var(--text-lg); margin-bottom: .7rem; }
+    .panel p { color: var(--color-text-muted); }
+    .timeline { display: grid; gap: 1rem; margin-top: 1.5rem; }
+    .timeline-item { padding-left: 1rem; border-left: 1px solid var(--color-divider); color: var(--color-text-muted); }
+    .timeline-item strong { color: var(--color-text); display: block; margin-bottom: .25rem; }
+    .cta-band { background: linear-gradient(135deg, var(--color-primary), color-mix(in srgb, var(--color-primary) 68%, var(--color-accent))); color: var(--color-text-inverse); border-radius: calc(var(--radius-xl) + .4rem); padding: clamp(2rem,5vw,3rem); display: grid; grid-template-columns: 1.1fr .9fr; gap: 2rem; box-shadow: var(--shadow-lg); }
+    .cta-band h2 { font: 700 var(--text-2xl)/1 var(--font-display); max-width: 10ch; }
+    .cta-band p { color: rgba(255,255,255,.84); }
+    .footer { padding: 2rem 0 3rem; color: var(--color-text-muted); }
+    .footer-row { padding-top: 1.5rem; border-top: 1px solid var(--color-divider); display: flex; justify-content: space-between; gap: 1rem; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; white-space: nowrap; }
+    @media (max-width: 980px) {
+      .hero-grid, .case-study, .leadership-grid, .proof-grid, .contact-grid, .cta-band { grid-template-columns: 1fr; }
+      .card, .card.large, .card.tall { grid-column: span 12; }
+      .meta-grid, .two-col { grid-template-columns: 1fr; }
+      .nav-links { position: absolute; left: 1rem; right: 1rem; top: calc(100% + .5rem); display: none; flex-direction: column; align-items: flex-start; padding: 1rem; background: var(--color-surface); border-radius: var(--radius-xl); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); box-shadow: var(--shadow-lg); }
+      .nav-links.open { display: flex; }
+      .menu-toggle { display: grid; }
+    }
+    @media (max-width: 720px) {
+      .nav .btn-primary { display: none; }
+      .section-head { flex-direction: column; align-items: start; }
+      .stat-grid, .footer-row { grid-template-columns: 1fr; display: grid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Ketan V home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5v14" /><path d="M18 5 9.5 12 18 19" /></svg>
+        </span>
+        <span>Ketan V</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#selected-work">Selected Work</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Switch theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <a class="btn btn-primary" href="#contact">Hire / Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Creative Lead • Executive Creative Director • Head of Design</span>
+          <h1>Building campaigns, products, and stories that move people and business.</h1>
+          <p class="hero-copy">I lead cross-format creative work across fintech campaigns, product UI, launch films, branded content, motion systems, and 3D visualization. My portfolio combines creative direction, craft, team management, and execution at scale so recruiters can quickly assess leadership range and commercial impact.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#selected-work">See selected work</a>
+            <a class="btn btn-secondary" href="#case-studies">Read case studies</a>
+          </div>
+          <p class="hero-note">This version uses your real project screenshots as thumbnails and expands key work into detailed recruiter-friendly case studies.</p>
+        </div>
+        <aside class="hero-panel" aria-label="Portfolio snapshot">
+          <span class="eyebrow">Portfolio snapshot</span>
+          <div class="stat-grid">
+            <div class="stat"><strong>1.1B+</strong><span>Views highlighted for Angel One IPL 2024–25.</span></div>
+            <div class="stat"><strong>50+</strong><span>Assets per IPL season across stadium and digital touchpoints.</span></div>
+            <div class="stat"><strong>3 films</strong><span>Launch film and brand film outputs shown in portfolio screenshots.</span></div>
+            <div class="stat"><strong>90%</strong><span>Approximate visual accuracy achieved in Marie Mas 3D jewellery work.</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="selected-work">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Selected work</span>
+            <h2>Curated projects that show leadership and range.</h2>
+          </div>
+          <p>The strongest senior portfolios emphasize high-impact projects, clear positioning, leadership, and case-study depth rather than simply displaying visuals, so this section curates your work across campaign leadership, product design, film, and 3D craft. [page:1]</p>
+        </div>
+        <div class="cards">
+          <article class="card large">
+            <div class="card-media"><img src="./project-angelone-ipl.jpg" alt="Angel One IPL campaign portfolio screenshot" width="1200" height="800" loading="lazy"></div>
+            <div class="card-body">
+              <span class="kicker">Fintech campaign leadership</span>
+              <h3>Angel One x IPL Campaign ’24 & ’25</h3>
+              <p>High-volume seasonal campaign leadership across on-ground LED, digital performance assets, social content, and Gen-AI-assisted production systems.</p>
+              <div class="tags"><span class="tag">Creative Lead</span><span class="tag">1.1B+ views</span><span class="tag">50+ assets / season</span><span class="tag">Team of 3</span></div>
+            </div>
+          </article>
+          <article class="card tall">
+            <div class="card-media"><img src="./project-angelone-ui.jpg" alt="Angel One trading app UI design screenshot" width="1200" height="800" loading="lazy"></div>
+            <div class="card-body">
+              <span class="kicker">Product UI / onboarding</span>
+              <h3>Angel One — Trading App UI Design</h3>
+              <p>Onboarding redesign, motion-led micro-interactions, and reusable UI kit development for Android and iOS.</p>
+              <div class="tags"><span class="tag">UI / Art Director</span><span class="tag">Motion design</span><span class="tag">Design system</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media"><img src="./project-mojocare.jpg" alt="Mojocare launch film screenshot" width="1200" height="800" loading="lazy"></div>
+            <div class="card-body">
+              <span class="kicker">Film / launch narrative</span>
+              <h3>Mojocare — Launch Film</h3>
+              <p>Creative direction, cinematography, edit rhythm, and sound design for a sensitive category launch.</p>
+              <div class="tags"><span class="tag">3 films</span><span class="tag">YouTube & Social</span><span class="tag">Creative Direction</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media"><img src="./project-angelone-brand-film.jpg" alt="Angel One brand film campaign screenshot" width="1200" height="800" loading="lazy"></div>
+            <div class="card-body">
+              <span class="kicker">TVC / brand positioning</span>
+              <h3>Angel One — Brand Film Campaign</h3>
+              <p>Three-film campaign built to reposition the product for first-time investors through strong art direction and asset governance.</p>
+              <div class="tags"><span class="tag">Agency management</span><span class="tag">Brand assets</span><span class="tag">TVC</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media"><img src="./project-marie-mas.jpg" alt="Marie Mas jewellery 3D visualization screenshot" width="1200" height="800" loading="lazy"></div>
+            <div class="card-body">
+              <span class="kicker">3D / Web AR</span>
+              <h3>Marie Mas</h3>
+              <p>Photoreal 3D jewellery animation from reference images with Web AR and approximately 90% real-world fidelity.</p>
+              <div class="tags"><span class="tag">Art Director</span><span class="tag">3D Modelling</span><span class="tag">Web AR</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media"><img src="./project-ad-films.jpg" alt="Ad films and commercial videos portfolio screenshot" width="1200" height="800" loading="lazy"></div>
+            <div class="card-body">
+              <span class="kicker">Commercial storytelling</span>
+              <h3>Ad Films / Commercial Videos / Social Media Ads</h3>
+              <p>Broader advertising work shaped by brand positioning, market insight, art styling, and audience resonance.</p>
+              <div class="tags"><span class="tag">Brand communication</span><span class="tag">Advertising</span><span class="tag">Creative direction</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="case-studies">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Case studies</span>
+            <h2>Detailed project stories recruiters can scan fast.</h2>
+          </div>
+          <p>Case studies are valuable because they show the challenge, your role, leadership, decision-making, and results behind the visuals, which helps senior hiring teams assess strategic thinking instead of only style. [page:1]</p>
+        </div>
+
+        <article class="case-study">
+          <div class="case-media"><img src="./project-angelone-ipl.jpg" alt="Angel One x IPL Campaign visual overview" width="1200" height="900" loading="lazy"></div>
+          <div class="case-content">
+            <span class="eyebrow">Case study 01</span>
+            <h3>Angel One x IPL Campaign ’24 & ’25</h3>
+            <p>Leading a full-season creative campaign across one of India’s highest-pressure sports marketing environments, balancing in-stadium impact with digital acquisition performance.</p>
+            <div class="meta-grid">
+              <div class="meta"><span>Role</span><strong>Creative Lead</strong></div>
+              <div class="meta"><span>Scale</span><strong>1.1B+ total views, 50+ assets each season</strong></div>
+              <div class="meta"><span>Team</span><strong>3-person lean production team</strong></div>
+            </div>
+            <div class="two-col">
+              <div class="detail-block">
+                <h4>The challenge</h4>
+                <p>Maintain a clear investing message across stadium media, digital performance ads, and social content during a highly competitive IPL season, while operating with a compact team and intense turnaround expectations.</p>
+              </div>
+              <div class="detail-block">
+                <h4>What I led</h4>
+                <ul>
+                  <li>On-ground LED perimeter and giant-screen creative.</li>
+                  <li>Google and Meta acquisition-focused video ad libraries.</li>
+                  <li>Social and digital content systems tied to the larger campaign.</li>
+                  <li>Gen-AI-supported content workflows without sacrificing brand consistency.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="detail-block">
+              <h4>Why it matters</h4>
+              <p>This project is strong proof of senior-level creative leadership because it combines scale, speed, team management, performance marketing, and cross-channel consistency in a real commercial environment.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-study">
+          <div class="case-media"><img src="./project-angelone-ui.jpg" alt="Angel One app UI redesign screens" width="1200" height="900" loading="lazy"></div>
+          <div class="case-content">
+            <span class="eyebrow">Case study 02</span>
+            <h3>Angel One — Trading App UI Design</h3>
+            <p>UI and art direction for a live onboarding experience aimed at reducing drop-off and making first-time investors feel more confident entering the product.</p>
+            <div class="meta-grid">
+              <div class="meta"><span>Role</span><strong>UI / Art Director</strong></div>
+              <div class="meta"><span>Platform</span><strong>Android & iOS</strong></div>
+              <div class="meta"><span>Status</span><strong>Live on app</strong></div>
+            </div>
+            <div class="two-col">
+              <div class="detail-block">
+                <h4>The challenge</h4>
+                <p>The onboarding experience had poor hierarchy and too much competing information, which made sign-up feel intimidating for first-time investors and increased friction before trade entry.</p>
+              </div>
+              <div class="detail-block">
+                <h4>What I did</h4>
+                <ul>
+                  <li>Redesigned screen hierarchy and visual flow in Figma.</li>
+                  <li>Introduced motion and micro-interactions to make progress feel responsive.</li>
+                  <li>Used Gen-AI tools to speed up asset creation while refining outputs to fit brand language.</li>
+                  <li>Built a reusable UI kit with components, tokens, typography, and icon logic.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="detail-block">
+              <h4>Why it matters</h4>
+              <p>This case shows you can bridge brand thinking and product experience, which is especially valuable for Head of Design roles that require leadership across both marketing and digital product surfaces.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-study">
+          <div class="case-media"><img src="./project-mojocare.jpg" alt="Mojocare launch film frame" width="1200" height="900" loading="lazy"></div>
+          <div class="case-content">
+            <span class="eyebrow">Case study 03</span>
+            <h3>Mojocare — Launch Film</h3>
+            <p>A launch communication problem in a sensitive category that required bold storytelling without being crude, vague, or forgettable.</p>
+            <div class="meta-grid">
+              <div class="meta"><span>Output</span><strong>3 films produced</strong></div>
+              <div class="meta"><span>Platforms</span><strong>YouTube & Social</strong></div>
+              <div class="meta"><span>Tone</span><strong>Bold & direct</strong></div>
+            </div>
+            <div class="two-col">
+              <div class="detail-block">
+                <h4>The challenge</h4>
+                <p>Introduce a men’s intimate health supplement in a way that felt honest and relatable while respecting category sensitivity and platform expectations.</p>
+              </div>
+              <div class="detail-block">
+                <h4>What I did</h4>
+                <ul>
+                  <li>Led end-to-end creative direction from script translation to tone definition.</li>
+                  <li>Shot the film with deliberate framing and lighting to convey subtext visually.</li>
+                  <li>Edited pacing and narrative arc in post.</li>
+                  <li>Designed the sound and music approach to reinforce the brand’s voice.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="detail-block">
+              <h4>Why it matters</h4>
+              <p>This is powerful evidence of narrative sensitivity, brand control, and leadership across concept, production, and post-production rather than only asset delivery.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-study">
+          <div class="case-media"><img src="./project-marie-mas.jpg" alt="Marie Mas jewellery render" width="1200" height="900" loading="lazy"></div>
+          <div class="case-content">
+            <span class="eyebrow">Case study 04</span>
+            <h3>Marie Mas</h3>
+            <p>Photoreal 3D jewellery animation created from single reference images so fine pieces could be shown with movement, sparkle, and craftsmanship online.</p>
+            <div class="meta-grid">
+              <div class="meta"><span>Role</span><strong>Art Director</strong></div>
+              <div class="meta"><span>Platform</span><strong>Web AR</strong></div>
+              <div class="meta"><span>Accuracy</span><strong>~90% real-world fidelity</strong></div>
+            </div>
+            <div class="two-col">
+              <div class="detail-block">
+                <h4>The challenge</h4>
+                <p>The client lacked 3D assets and studio setup, so the task was to achieve lifelike jewellery representation using very limited source material while preserving craftsmanship cues.</p>
+              </div>
+              <div class="detail-block">
+                <h4>What I did</h4>
+                <ul>
+                  <li>Modelled jewellery pieces in 3D from reference imagery.</li>
+                  <li>Built convincing material, light, diamond, and metal rendering.</li>
+                  <li>Animated slow rotations and detail reveals for premium product storytelling.</li>
+                  <li>Managed client expectations and iterative review rounds until approval.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="detail-block">
+              <h4>Why it matters</h4>
+              <p>This case widens your portfolio beyond campaigns and proves high-craft execution, technical visualization skill, and premium product sensitivity—useful differentiation for executive creative roles.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="leadership">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Leadership</span>
+            <h2>The signals senior recruiters are actually scanning for.</h2>
+          </div>
+          <p>Creative director portfolios should highlight leadership, team collaboration, problem-solving, results, testimonials, and organized presentation, because senior hiring decisions go beyond aesthetics alone. [page:1]</p>
+        </div>
+        <div class="leadership-grid">
+          <article class="panel">
+            <h3>Vision setting</h3>
+            <p>You move fluidly between campaign narrative, UI systems, film tone, and product visualization, which helps position you as a leader who can define creative direction across formats rather than in one medium only.</p>
+          </article>
+          <article class="panel">
+            <h3>Operational leadership</h3>
+            <p>Your IPL and brand campaign work shows volume handling, deadline pressure, multi-asset delivery, and coordination with small teams or external agencies under real business constraints.</p>
+          </article>
+          <article class="panel">
+            <h3>Commercial thinking</h3>
+            <p>Your projects repeatedly connect creativity to investor onboarding, customer acquisition, product positioning, category messaging, and brand consistency, which is exactly the business framing senior recruiters want to see.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container" style="display:grid; grid-template-columns:.95fr 1.05fr; gap:2rem; align-items:start;">
+        <div>
+          <span class="eyebrow">About</span>
+          <h2 style="margin-top:1rem; font:700 var(--text-2xl)/1 var(--font-display); letter-spacing:-.03em;">A multi-format creative leader with strong execution depth.</h2>
+        </div>
+        <div>
+          <p style="color:var(--color-text-muted);">The best introduction in a creative director portfolio should clearly say who you are, what you specialize in, and the leadership and strategic skills you bring, so this section frames you as a creative leader spanning brand communication, product experience, film, motion, and 3D-led storytelling. [page:1]</p>
+          <div class="timeline">
+            <div class="timeline-item"><strong>Positioning</strong> I lead campaigns, product experiences, films, and visual systems that convert complex business goals into clear, high-quality creative output.</div>
+            <div class="timeline-item"><strong>Strengths</strong> Creative direction, team management, brand communication, UI thinking, motion systems, advertising, cinematography, video editing, and 3D visualization.</div>
+            <div class="timeline-item"><strong>Best-fit roles</strong> Creative Lead, Executive Creative Director, Head of Design, or hybrid leadership roles that combine brand, campaign, content, and product storytelling.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <span class="eyebrow" style="background:rgba(255,255,255,.12); color:white;">Contact</span>
+            <h2>Open to creative leadership opportunities.</h2>
+            <p>Portfolio best practices recommend a clear call-to-action so visitors can quickly reach out, which is why this closing section is designed to convert recruiter interest into a conversation. [page:1]</p>
+          </div>
+          <div class="contact-grid">
+            <article class="panel" style="background:rgba(255,255,255,.08); color:white; border-color:rgba(255,255,255,.18);">
+              <h3>Email</h3>
+              <p style="color:rgba(255,255,255,.84);">Add your email here</p>
+            </article>
+            <article class="panel" style="background:rgba(255,255,255,.08); color:white; border-color:rgba(255,255,255,.18);">
+              <h3>LinkedIn</h3>
+              <p style="color:rgba(255,255,255,.84);">Add your LinkedIn profile here</p>
+            </article>
+            <article class="panel" style="background:rgba(255,255,255,.08); color:white; border-color:rgba(255,255,255,.18);">
+              <h3>Résumé / PDF</h3>
+              <p style="color:rgba(255,255,255,.84);">Add your downloadable CV or credentials deck here</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <p>Built from your real screenshots and structured for recruiter-friendly executive review.</p>
+      <p>Next improvement: replace placeholder contact details and add live video / case-study URLs.</p>
+    </div>
+  </footer>
+
+  <script>
+    const html = document.documentElement;
+    const themeToggle = document.querySelector('[data-theme-toggle]');
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    const setThemeIcon = (mode) => {
+      themeToggle.innerHTML = mode === 'dark'
+        ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>'
+        : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>';
+      themeToggle.setAttribute('aria-label', mode === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+    };
+    const initialTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    html.setAttribute('data-theme', initialTheme);
+    setThemeIcon(initialTheme);
+    themeToggle.addEventListener('click', () => {
+      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      setThemeIcon(next);
+    });
+    menuToggle?.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('open')));
+  </script>
+</body>
+</html>
